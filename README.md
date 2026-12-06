@@ -14,9 +14,7 @@ LotteryAi is a advanced lottery prediction artificial intelligence that uses sta
 
 ## 🤖 Get AI Predictions Instantly using Lottery.app Cloud
 
-
-- 🔢 **Quick Predictions** — 5 AI-ranked number combinations — $5
-- 📄 **Full Lab Certificate PDF** — 10 predictions, risk analysis, 20+ statistical modules, signed PDF — $15
+- 📄 **Full Lab Certificate PDF** — 10 predictions, risk analysis, 20+ statistical modules, signed PDF — $49 
 
 💳 Pay with ** · ETH USDT · BNB USDT** — results delivered automatically on payment confirmation.
 
