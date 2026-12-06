@@ -12,16 +12,15 @@ LotteryAi is a advanced lottery prediction artificial intelligence that uses sta
 
 ------------------------------------------------------------------
 
-## 🤖 Get AI Predictions Instantly on Telegram
+## 🤖 Get AI Predictions Instantly using Lottery.app Cloud
 
-Join **@lotteryaioracle** — Oracle's Telegram bot delivers AI-powered lottery predictions directly to your DM. No setup, no hardware required.
 
 - 🔢 **Quick Predictions** — 5 AI-ranked number combinations — $5
 - 📄 **Full Lab Certificate PDF** — 10 predictions, risk analysis, 20+ statistical modules, signed PDF — $15
 
-💳 Pay with **BTC · ETH · BNB** — results delivered automatically on payment confirmation.
+💳 Pay with ** · ETH USDT · BNB USDT** — results delivered automatically on payment confirmation.
 
-👉 **Join now:** https://t.me/lotteryaioracle
+👉 **Join now:** https://lotteryai.app
 
 
 ------------------
@@ -31,7 +30,7 @@ Join **@lotteryaioracle** — Oracle's Telegram bot delivers AI-powered lottery 
 
 ### Advanced LotteryAI for Windows 11 PRO from here:
 
-https://buymeacoffee.com/imogene/e/155047
+https://lotteryai.app
 
 ### This AI is optimised for CUDA and Threadripper and multiple GPUs.
 ------------------------------------------------------------------
@@ -42,7 +41,7 @@ https://buymeacoffee.com/imogene/e/155047
 
 Each report includes 10 ranked number combinations, 20+ statistical analysis modules, risk assessment, and a signed PDF certificate.
 
-🛒 Order here: https://buymeacoffee.com/imogene/commissions
+🛒 Order here: https://lotteryai.app
 
 📄 Sample report: https://github.com/CorvusCodex/LotteryAi/blob/main/demo.pdf
 
@@ -65,15 +64,10 @@ To use LotteryAi, you will need to have a data file containing past lottery resu
 
 Once you have the data file, you can run the `LotteryAi.py` script to train the model and generate predictions. The script will print the generated ASCII art and the first ten rows of predicted numbers to the console.
 
-Documentation is included in the standalone version.
 
-If generated dataset is needed you can buy one generated from here
-https://www.buymeacoffee.com/CorvusCodex/e/154462
-
-or order custom from here:
-https://buymeacoffee.com/corvuscodex/commissions
 
 >Support my work:<br>
+## Buy me some equipment (To develop/train more powerfull versions and to develop standalone versions for MacOS):
 >BTC: bc1q7wth254atug2p4v9j3krk9kauc0ehys2u8tgg3<br>
 >POL/ETH/BNB: 0x68B6D33Ad1A3e0aFaDA60d6ADf8594601BE492F0<br>
 >SOL: FsX3CsTFkRjzne2KiD8gjw3PEW2bYqezKfydAP55BVj7<br>
@@ -81,10 +75,6 @@ https://buymeacoffee.com/corvuscodex/commissions
 
 -----
 
-## Buy me some equipment (To develop/train more powerfull versions and to develop standalone versions for MacOS):
-https://www.buymeacoffee.com/corvuscodex/
-
------
 
 ## Disclaimer
 
